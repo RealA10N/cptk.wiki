@@ -21,6 +21,9 @@ Check that the CLI is installed properly using:
 cptk --help
 ```
 
+Note that you may need to open a new terminal session for the change to take effect.
+In some cases, a full restart may be required.
+
 ## Linux
 
 Install using the distributed release from PyPI using pip:
