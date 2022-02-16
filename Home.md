@@ -10,9 +10,16 @@
 
 ## Table of Contents
 
-- [Getting started]()
-  - [Install cptk]()
-  - [Initialize a cptk project]()
-  - [Clone a problem]()
-  - [Compiling and testing your solution]()
-  - [Continue reading]()
+- [Getting started]
+  - [Install cptk]
+  - [Initialize a cptk project]
+  - [Clone a problem]
+  - [Compiling and testing your solution]
+  - [Continue reading]
+
+[Getting started]: https://github.com/RealA10N/cptk/wiki/Getting-Started
+[Install cptk]: https://github.com/RealA10N/cptk/wiki/Getting-Started#install-cptk
+[Initialize a cptk project]: https://github.com/RealA10N/cptk/wiki/Getting-Started#initialize-a-cptk-project
+[Clone a problem]: https://github.com/RealA10N/cptk/wiki/Getting-Started#clone-a-problem
+[Compiling and testing your solution]: https://github.com/RealA10N/cptk/wiki/Getting-Started#compiling-and-testing-your-solution
+[Continue reading]: https://github.com/RealA10N/cptk/wiki/Getting-Started#continue-reading
